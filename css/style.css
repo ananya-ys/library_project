@@ -1,0 +1,263 @@
+/* ====== GOOGLE FONT ====== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* ====== GLOBAL ====== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffe5d4, #ffd1b3, #ffb899);
+    background-size: 400% 400%;
+    animation: gradientMove 12s ease infinite;
+    margin: 0;
+    padding: 40px;
+}
+
+/* Soft background gradient animation */
+@keyframes gradientMove {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* ====== CONTAINER ====== */
+.container {
+    max-width: 500px;
+    margin: auto;
+    background: #ffffffee;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 35px rgba(255, 130, 91, 0.25);
+    backdrop-filter: blur(6px);
+    transition: transform 0.2s ease;
+}
+
+.container:hover {
+    transform: translateY(-3px);
+}
+
+/* ====== HEADINGS ====== */
+h2, h3 {
+    text-align: center;
+    color: #d95f37;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* ====== FORM ====== */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+    font-weight: 500;
+    color: #b15533;
+}
+
+/* Cute rounded inputs */
+input[type="text"],
+input[type="password"],
+input[type="number"] {
+    padding: 12px;
+    border: 2px solid #ffd0b5;
+    border-radius: 12px;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #ff9f75;
+    outline: none;
+    box-shadow: 0 0 8px rgba(255, 150, 91, 0.35);
+}
+
+/* ====== BUTTONS ====== */
+button {
+    padding: 12px;
+    background: #ff9f75;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-weight: 500;
+}
+
+button:hover {
+    background: #ff8755;
+    transform: scale(1.03);
+}
+
+/* ====== LINKS ====== */
+a {
+    color: #d95f37;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ====== MESSAGES ====== */
+.error {
+    background: #ffe3dd;
+    padding: 12px;
+    border-left: 4px solid #ff7a5c;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    color: #a63d2f;
+}
+
+.info {
+    background: #ffefd9;
+    padding: 12px;
+    border-left: 4px solid #ffb36b;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    color: #a0662f;
+}
+
+/* ====== TABLES ====== */
+table {
+    width: 100%;
+    background: #ffffffdd;
+    border-radius: 15px;
+    padding: 10px;
+    border-collapse: collapse;
+    box-shadow: 0 5px 20px rgba(255, 114, 67, 0.15);
+}
+
+table th, table td {
+    padding: 12px;
+    border-bottom: 1px solid #ffccb3;
+}
+
+table th {
+    background: #ffe5d6;
+    color: #d95f37;
+}
+
+table tr:hover {
+    background: #fff7f2;
+}
+
+/* Top-right links */
+.link-right {
+    float: right;
+    margin-left: 10px;
+    padding: 6px 10px;
+    background: #ffe3d1;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.link-right:hover {
+    background: #ffd1b5;
+    transform: scale(1.05);
+}
+
+.link-right.danger {
+    background: #ffd6d6;
+    color: #b82121;
+}
+
+/* ===== CUTE DASHBOARD FIXES ===== */
+.cute-dashboard {
+    max-width: 900px;
+}
+
+/* Center top buttons */
+.top-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+/* Cute button styles */
+.cute-btn {
+    padding: 10px 18px;
+    border-radius: 12px;
+    font-weight: 500;
+    transition: 0.2s;
+    font-size: 15px;
+}
+
+.soft-btn {
+    background: #ffe2cc;
+    color: #d95f37;
+}
+
+.soft-btn:hover {
+    background: #ffd0b3;
+}
+
+.danger-btn {
+    background: #ffb7b7;
+    color: #a94444;
+}
+
+.danger-btn:hover {
+    background: #ffa3a3;
+}
+
+/* Make table scrollable on small screens */
+.table-container {
+    overflow-x: auto;
+}
+
+/* Cute request button */
+.request-btn {
+    background: #ffa577;
+    border-radius: 10px;
+    padding: 10px 14px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.request-btn:hover {
+    background: #ff8755;
+}
+
+/* ===== Fees Form Fixes ===== */
+.fee-form input[type="text"],
+.fee-form input[type="number"],
+.fee-form input[type="date"],
+.fee-form select {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #ffd0b5;
+    border-radius: 12px;
+    font-size: 16px;
+    transition: 0.2s;
+    box-sizing: border-box;
+}
+
+.fee-form input:focus,
+.fee-form select:focus {
+    border-color: #ffa577;
+    outline: none;
+    box-shadow: 0 0 8px rgba(255,140,90,0.35);
+}
+
+/* Match button width */
+.fee-form button {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    border-radius: 15px;
+    background: #ffa577;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.fee-form button:hover {
+    background: #ff8755;
+    transform: scale(1.02);
+}
